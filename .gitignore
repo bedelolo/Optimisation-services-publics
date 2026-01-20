@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Project specific
+# Uncomment below if you want to exclude data from git (recommended for large files)
+# data/raw/
+# data/processed/
+
+# Streamlit
+.streamlit/

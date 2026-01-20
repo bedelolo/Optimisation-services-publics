@@ -1,0 +1,12 @@
+--- TOP 10 COMMUNES SOUS-DESSERVIES (Taux le plus faible) ---
+  commune   region  population  nb_demandes  taux_penetration_1000
+     Lomé Maritime      424644            7               0.016484
+    Aného Maritime      179805           25               0.139040
+   Tsévié Maritime      128421           28               0.218033
+Sotouboua Centrale      155452           56               0.360240
+  Kpalimé Plateaux      106987           40               0.373877
+     Kara     Kara      165744           69               0.416305
+  Dapaong  Savanes      115222           55               0.477339
+   Sokodé Centrale      116781           60               0.513782
+    Vogan Maritime       48777           32               0.656047
+ Atakpamé Plateaux       58073           42               0.723228
