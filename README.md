@@ -57,7 +57,7 @@ Ce projet nécessite **Python 3.8+**.
 ### 1. Lancer le Dashboard (Tableau de Bord)
 Pour accéder à l'interface de pilotage interactive :
 ```bash
-streamlit run dashboard/app.py
+python -m streamlit run dashboard/app.py 
 ```
 Le dashboard s'ouvrira automatiquement dans votre navigateur (généralement à l'adresse `http://localhost:8501`).
 
